@@ -1,19 +1,39 @@
 {
-  "generatedAt": "2026-12-05T05:12:02.311Z",
+  "generatedAt": "2026-12-05T14:54:11.169Z",
   "sources": [
     "https://facilitator.openx402.ai/discovery/resources",
     "https://facilitator.payai.network/discovery/resources"
   ],
   "counts": {
     "total": 106,
-    "alive": 90,
-    "sellable": 86,
-    "hosts": 29
+    "alive": 98,
+    "sellable": 96,
+    "hosts": 37
   },
   "services": [
     {
-      "url": "https://2captcha.x402.paysponge.com/createTask",
-      "host": "2captcha.x402.paysponge.com",
+      "url": "https://agent402.tools/api/hash",
+      "host": "agent402.tools",
+      "type": "http",
+      "network": "eip155:1329",
+      "price": {
+        "raw": "1000",
+        "usd": null,
+        "asset": "0xe15fc38f6d8c56af07bbcbe3baf5708a2bf42392"
+      },
+      "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:26:00.860Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://api.dev.hypercli.com/agents/x402/solo",
+      "host": "api.dev.hypercli.com",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -21,614 +41,14 @@
         "usd": 0.01,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x6302D9e6DBB22fEC3c350551568Bb39B4b35Ad57",
+      "payTo": "0xEbAFCd94180A67D4a25A46aA1774864C9000895D",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:31.411Z",
+      "lastIndexed": "2026-12-05T14:32:40.564Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
-      "httpStatus": 404,
+      "httpStatus": 405,
       "challengePresent": false,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/arbitrum-one/contract-review",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:42161",
-      "price": {
-        "raw": "250000",
-        "usd": null,
-        "asset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:21.723Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/arbitrum-one/defi-validator",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:42161",
-      "price": {
-        "raw": "25000",
-        "usd": null,
-        "asset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:22:33.341Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/arbitrum-one/forensic-snapshot",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:42161",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:05.409Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/arbitrum-one/payment-guardian",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:42161",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:21:48.131Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/arbitrum-one/stablecoin-sentinel",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:42161",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:23:26.296Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/arbitrum-one/transaction-firewall",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:42161",
-      "price": {
-        "raw": "50000",
-        "usd": null,
-        "asset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:21:19.218Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/avalanche/contract-review",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:43114",
-      "price": {
-        "raw": "250000",
-        "usd": null,
-        "asset": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:36.112Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/avalanche/defi-validator",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:43114",
-      "price": {
-        "raw": "25000",
-        "usd": null,
-        "asset": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:22:55.734Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/avalanche/forensic-snapshot",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:43114",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:13.672Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/avalanche/payment-guardian",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:43114",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:22:08.618Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/avalanche/stablecoin-sentinel",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:43114",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:23:56.273Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/avalanche/transaction-firewall",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:43114",
-      "price": {
-        "raw": "50000",
-        "usd": null,
-        "asset": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:21:33.602Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/base/contract-review",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "250000",
-        "usd": 0.25,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:17.747Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/base/defi-validator",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "25000",
-        "usd": 0.025,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:22:23.607Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/base/forensic-snapshot",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "20000",
-        "usd": 0.02,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:00.688Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/base/payment-guardian",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "20000",
-        "usd": 0.02,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:21:40.792Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/base/stablecoin-sentinel",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "20000",
-        "usd": 0.02,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:23:11.310Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/base/transaction-firewall",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "50000",
-        "usd": 0.05,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:21:11.988Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/bnb-smart-chain/contract-review",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:56",
-      "price": {
-        "raw": "250000000000000000",
-        "usd": null,
-        "asset": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:26:59.340Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/bnb-smart-chain/defi-validator",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:56",
-      "price": {
-        "raw": "25000000000000000",
-        "usd": null,
-        "asset": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:26:35.857Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/bnb-smart-chain/forensic-snapshot",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:56",
-      "price": {
-        "raw": "20000000000000000",
-        "usd": null,
-        "asset": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:26:55.317Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/bnb-smart-chain/payment-guardian",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:56",
-      "price": {
-        "raw": "20000000000000000",
-        "usd": null,
-        "asset": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:26:23.545Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/bnb-smart-chain/stablecoin-sentinel",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:56",
-      "price": {
-        "raw": "20000000000000000",
-        "usd": null,
-        "asset": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:26:50.992Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/bnb-smart-chain/transaction-firewall",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:56",
-      "price": {
-        "raw": "50000000000000000",
-        "usd": null,
-        "asset": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:26:16.377Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/polygon/contract-review",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:137",
-      "price": {
-        "raw": "250000",
-        "usd": null,
-        "asset": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:31.436Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/polygon/defi-validator",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:137",
-      "price": {
-        "raw": "25000",
-        "usd": null,
-        "asset": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:22:48.566Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/polygon/forensic-snapshot",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:137",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:24:09.654Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/polygon/payment-guardian",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:137",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:21:55.856Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/polygon/stablecoin-sentinel",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:137",
-      "price": {
-        "raw": "20000",
-        "usd": null,
-        "asset": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:23:41.182Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.aforgethic.com/commerce/v1/paid/polygon/transaction-firewall",
-      "host": "api.aforgethic.com",
-      "type": "http",
-      "network": "eip155:137",
-      "price": {
-        "raw": "50000",
-        "usd": null,
-        "asset": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"
-      },
-      "payTo": "0x4A463718F67398Db4581144083f6c9f8e466B3E7",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:21:26.394Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
       "probedWith": "GET"
     },
     {
@@ -644,7 +64,7 @@
       "payTo": "J7ZvJEspvwP1oRxQZ7mYmNmT22NTm3GWq3t7HEbvPZYx",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:36:57.558Z",
+      "lastIndexed": "2026-12-05T13:36:58.742Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -652,59 +72,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://api.paysponge.com/text",
-      "host": "api.paysponge.com",
+      "url": "https://api.ruckerlabs.org/v1/solana/market-state",
+      "host": "api.ruckerlabs.org",
       "type": "http",
       "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
       "price": {
-        "raw": "20000",
+        "raw": "5000",
         "usd": null,
         "asset": "epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v"
       },
-      "payTo": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "payTo": "GtARxXoqZbtpoFWBTcQMTNMU2CeHrLRmcxWpUYSytDkz",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:49:01.532Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 404,
-      "challengePresent": false,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://api.paysponge.com/v1/numbers",
-      "host": "api.paysponge.com",
-      "type": "http",
-      "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-      "price": {
-        "raw": "10000",
-        "usd": null,
-        "asset": "epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v"
-      },
-      "payTo": "9hw9Py9uMGtXRNpABZjifcK1t3suwzjyri9L9QYKg6zZ",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:48:21.595Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 404,
-      "challengePresent": false,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/checksum",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:33.137Z",
+      "lastIndexed": "2026-12-05T14:32:16.317Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -712,168 +92,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/csv-json",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:24.409Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/encode-decode",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:27.333Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/html-markdown",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:41.501Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/number-to-words",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:38.739Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/semver",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:30.246Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/unit-convert",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:35.957Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://fteqj-38-190-138-230.run.pinggy-free.link/api/uuid",
-      "host": "fteqj-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:21.356Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://hodoyoku.pages.dev/api/v1/trip-check-jobs",
-      "host": "hodoyoku.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "10000",
-        "usd": 0.01,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xEf022A5CDfceca3cd9077208f87667Bd521D68a1",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:03:41.379Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 404,
-      "challengePresent": false,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/air/station",
-      "host": "koreadata-api.pages.dev",
+      "url": "https://extract.hackerwalablog.in/extract",
+      "host": "extract.hackerwalablog.in",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -881,10 +101,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
+      "payTo": "0xC478d19C738c6C212db5210431C1a6567542c7FE",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:16:22.405Z",
+      "lastIndexed": "2026-12-05T14:47:12.083Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -892,188 +112,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://koreadata-api.pages.dev/v1/building/registry",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "5000",
-        "usd": 0.005,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:28:51.837Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/company/business",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "5000",
-        "usd": 0.005,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:27:36.775Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/company/nps",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "5000",
-        "usd": 0.005,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:16:28.430Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/food/category",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "2000",
-        "usd": 0.002,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:28:44.304Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/food/nutrition2",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "2000",
-        "usd": 0.002,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:28:34.770Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/food/restaurant",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "2000",
-        "usd": 0.002,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:27:16.254Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/realestate/apt-info",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "2000",
-        "usd": 0.002,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:28:58.753Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/realestate/rtms",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "5000",
-        "usd": 0.005,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:27:44.639Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/tourism/area",
-      "host": "koreadata-api.pages.dev",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "2000",
-        "usd": 0.002,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:27:52.151Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": true,
-      "httpStatus": 402,
-      "challengePresent": true,
-      "probedWith": "GET"
-    },
-    {
-      "url": "https://koreadata-api.pages.dev/v1/tourism/detail",
-      "host": "koreadata-api.pages.dev",
+      "url": "https://extract.hackerwalablog.in/feed",
+      "host": "extract.hackerwalablog.in",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1081,10 +121,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
+      "payTo": "0xC478d19C738c6C212db5210431C1a6567542c7FE",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:27:02.200Z",
+      "lastIndexed": "2026-12-05T14:47:22.806Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1092,19 +132,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://koreadata-api.pages.dev/v1/tourism/festivals",
-      "host": "koreadata-api.pages.dev",
+      "url": "https://extract.hackerwalablog.in/links",
+      "host": "extract.hackerwalablog.in",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "2000",
-        "usd": 0.002,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
+      "payTo": "0xC478d19C738c6C212db5210431C1a6567542c7FE",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:27:59.634Z",
+      "lastIndexed": "2026-12-05T14:47:20.016Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1112,19 +152,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://koreadata-api.pages.dev/v1/tourism/places-nearby",
-      "host": "koreadata-api.pages.dev",
+      "url": "https://extract.hackerwalablog.in/read",
+      "host": "extract.hackerwalablog.in",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "2000",
-        "usd": 0.002,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x83Dc77140A8D19643aDDA68E5B881940b5Bc1194",
+      "payTo": "0xC478d19C738c6C212db5210431C1a6567542c7FE",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:27:10.350Z",
+      "lastIndexed": "2026-12-05T14:47:15.279Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1132,8 +172,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/checksum",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/checksum",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1144,7 +184,7 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:33.996Z",
+      "lastIndexed": "2026-12-05T13:50:32.727Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
@@ -1152,8 +192,8 @@
       "probedWith": null
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/csv-json",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/csv-json",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1164,7 +204,7 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:25.063Z",
+      "lastIndexed": "2026-12-05T13:50:24.208Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
@@ -1172,8 +212,8 @@
       "probedWith": null
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/encode-decode",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/encode-decode",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1184,7 +224,7 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:28.030Z",
+      "lastIndexed": "2026-12-05T13:50:27.005Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
@@ -1192,8 +232,8 @@
       "probedWith": null
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/html-markdown",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/html-markdown",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1204,7 +244,7 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:42.991Z",
+      "lastIndexed": "2026-12-05T13:50:41.328Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
@@ -1212,8 +252,8 @@
       "probedWith": null
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/number-to-words",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/number-to-words",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1224,7 +264,7 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:39.950Z",
+      "lastIndexed": "2026-12-05T13:50:38.523Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
@@ -1232,8 +272,8 @@
       "probedWith": null
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/semver",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/semver",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1244,7 +284,7 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:30.989Z",
+      "lastIndexed": "2026-12-05T13:50:29.836Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
@@ -1252,8 +292,8 @@
       "probedWith": null
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/unit-convert",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/unit-convert",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1264,7 +304,7 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:37.037Z",
+      "lastIndexed": "2026-12-05T13:50:35.636Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
@@ -1272,8 +312,8 @@
       "probedWith": null
     },
     {
-      "url": "https://mamuh-38-190-138-230.run.pinggy-free.link/api/uuid",
-      "host": "mamuh-38-190-138-230.run.pinggy-free.link",
+      "url": "https://fjggh-38-190-138-230.run.pinggy-free.link/api/uuid",
+      "host": "fjggh-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1284,12 +324,52 @@
       "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:48:21.944Z",
+      "lastIndexed": "2026-12-05T13:50:21.399Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": false,
       "httpStatus": null,
       "challengePresent": false,
       "probedWith": null
+    },
+    {
+      "url": "https://hermes-price-api.wooded-mountain.workers.dev/v1/mprices",
+      "host": "hermes-price-api.wooded-mountain.workers.dev",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "1000",
+        "usd": 0.001,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0x07849ccc19182112e537408dbb88ad1b5d929d0a",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:05:29.868Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 403,
+      "challengePresent": false,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://loki.freedomlab.space/x402/rail",
+      "host": "loki.freedomlab.space",
+      "type": "http",
+      "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+      "price": {
+        "raw": "1000",
+        "usd": null,
+        "asset": "epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v"
+      },
+      "payTo": "GjGfjN7uaDuieHMgBA1bxPEF9zSb33LEukrknnAXwdWv",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:34:28.666Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
     },
     {
       "url": "https://mpp.hyreagent.fun/trenches/new-tokens",
@@ -1300,172 +380,12 @@
       "payTo": "7G73PLhKvAPBGTzG5ESAE4coE7QrVeTTKfhTxQZbyGgC",
       "x402Version": 1,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:11:39.555Z",
+      "lastIndexed": "2026-12-05T14:41:39.295Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
       "challengePresent": true,
       "probedWith": "GET"
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/checksum",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:32.275Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/csv-json",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:24.127Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/encode-decode",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:26.851Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/html-markdown",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:40.916Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/number-to-words",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:38.017Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/semver",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:29.519Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/unit-convert",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:35.188Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
-    },
-    {
-      "url": "https://mvcra-38-190-138-230.run.pinggy-free.link/api/uuid",
-      "host": "mvcra-38-190-138-230.run.pinggy-free.link",
-      "type": "http",
-      "network": "eip155:8453",
-      "price": {
-        "raw": "0",
-        "usd": 0,
-        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      },
-      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
-      "x402Version": 2,
-      "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:21.378Z",
-      "source": "https://facilitator.payai.network/discovery/resources",
-      "alive": false,
-      "httpStatus": null,
-      "challengePresent": false,
-      "probedWith": null
     },
     {
       "url": "https://nano.stacknodehost.com/api/base64",
@@ -1580,7 +500,7 @@
       "payTo": "0x4F568Bf0cE8537CBE7a0DAF1A43C955e0a648db9",
       "x402Version": 2,
       "facilitator": "facilitator.openx402.ai",
-      "lastIndexed": 1796419828,
+      "lastIndexed": 1796447475,
       "source": "https://facilitator.openx402.ai/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1588,19 +508,979 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://nightshift-agent.solaris-organization.workers.dev/api/weather",
-      "host": "nightshift-agent.solaris-organization.workers.dev",
+      "url": "https://onlinewebdirectory.net/v1/list",
+      "host": "onlinewebdirectory.net",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "2000",
-        "usd": 0.002,
+        "raw": "30000",
+        "usd": 0.03,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x37d264489F968c8E42299c6ED79367ecF02f8400",
+      "payTo": "0x2C623dB176038d51BFEc010Ac816E342455CfaBD",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:07:30.208Z",
+      "lastIndexed": "2026-12-05T13:34:43.245Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://randomfactsx402.vercel.app/api/random-fact",
+      "host": "randomfactsx402.vercel.app",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "500000",
+        "usd": 0.5,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xB5F08f2db7baA682f308BAa02cf0Edb35AcA336a",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:00:00.374Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/13f-holdings",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:52:04.707Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/agent-reputation",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "15000",
+        "usd": 0.015,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:51:06.130Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/airport-info",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:01:44.730Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/analyst-ratings",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:02:14.360Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/arb-scan",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:46:29.910Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/audit-claims",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:40:57.393Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/backtest-evidence",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:52:32.693Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/catalyst",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:45:28.849Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/compute-availability",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "50000",
+        "usd": 0.05,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:50:03.740Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/diff",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "9000",
+        "usd": 0.009,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:04:38.645Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/earnings-calendar",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:02:34.074Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/flight-tracker",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:48:03.377Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/geo-gate",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:44:19.622Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/gpu-quotes",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:49:29.657Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/injection-check",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:58:49.320Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/kya-check",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "7000",
+        "usd": 0.007,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:59:28.881Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/links",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "3000",
+        "usd": 0.003,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:58:05.869Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/liquidations",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:00:30.323Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/market",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "3000",
+        "usd": 0.003,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:45:26.575Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/market-sent",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:02:52.052Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/mev-scan",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:43:02.009Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/nl-sql",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:41:18.094Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/prices",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:41:44.840Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-bell",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:50:21.978Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-devices",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:50:59.513Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-entropy-seed",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:51:18.702Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-grover",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "30000",
+        "usd": 0.03,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:51:56.027Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-noise-sim",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "150000",
+        "usd": 0.15,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:55:49.581Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-pqc-audit",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "50000",
+        "usd": 0.05,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:53:13.630Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-qpu-status",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:51:37.674Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-risk-bond",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "40000",
+        "usd": 0.04,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:52:14.536Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quantum-shors",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "300000",
+        "usd": 0.3,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:47:26.825Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/quote-room",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "12000",
+        "usd": 0.012,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:50:04.820Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/risk-grade",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:42:06.880Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/sec-parse",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "30000",
+        "usd": 0.03,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:01:26.392Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/short-interest",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:03:41.053Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/summarize",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "9000",
+        "usd": 0.009,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:00:09.707Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/swarm-status",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "12000",
+        "usd": 0.012,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:50:36.091Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/token-unlocks",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:00:50.459Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/trust/check",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:49:00.705Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/tts",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "20000",
+        "usd": 0.02,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:47:00.482Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/vault-fill",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "8000",
+        "usd": 0.008,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:59:48.215Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/wallet",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "3000",
+        "usd": 0.003,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:45:52.389Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/wallet-intel",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "10000",
+        "usd": 0.01,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:49:22.223Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/weather",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "3000",
+        "usd": 0.003,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:43:33.007Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/whale",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "3000",
+        "usd": 0.003,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:58:26.403Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://relay.imagiolabs.com/wiki-pack",
+      "host": "relay.imagiolabs.com",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "5000",
+        "usd": 0.005,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xcdd03e4def16d1327295163580a67794a8b8fb9d",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:44:38.944Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1620,7 +1500,7 @@
       "payTo": "AQqnMFBwGZEoti85aTVRy8XYpKrho7GaMDx9ZB3CEeKA",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T05:07:16.169Z",
+      "lastIndexed": "2026-12-05T14:52:50.678Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1628,8 +1508,28 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-aksi.jefriardi-88.workers.dev/now",
-      "host": "world-clock-aksi.jefriardi-88.workers.dev",
+      "url": "https://sol.blockrun.ai/api/v1/pm/polymarket/positions",
+      "host": "sol.blockrun.ai",
+      "type": "http",
+      "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+      "price": {
+        "raw": "7500",
+        "usd": null,
+        "asset": "epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v"
+      },
+      "payTo": "J28Fii2VFnJcavvaeEfsKc628htk3mnrZKubD7WsGStW",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:34:50.807Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://vapi-unified-node.dangerous40-ds.workers.dev/liquidity",
+      "host": "vapi-unified-node.dangerous40-ds.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1637,10 +1537,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x15a53f50ff0769491be8636d39603adc203283e0",
+      "payTo": "0x452993071FdE3743767f98f339E90D9A313BBf3B",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:18:52.160Z",
+      "lastIndexed": "2026-12-05T14:17:43.589Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1648,8 +1548,28 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-alpin.jefriardi-88.workers.dev/now",
-      "host": "world-clock-alpin.jefriardi-88.workers.dev",
+      "url": "https://werner.ddns.net/price",
+      "host": "werner.ddns.net",
+      "type": "http",
+      "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+      "price": {
+        "raw": "1000",
+        "usd": null,
+        "asset": "epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v"
+      },
+      "payTo": "vz9No3Xm1EfPcuF56bWc7zV4r1k9TRs9UuDckGCocvv",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T13:36:35.211Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://world-clock-8je.jefriardi-88.workers.dev/now",
+      "host": "world-clock-8je.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1657,10 +1577,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x5241523ffaae5537a50ec7b8872a015cbc1c07c8",
+      "payTo": "0x3551fa4aed76271e7677da31e677f7d650040ebf",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:18:50.570Z",
+      "lastIndexed": "2026-12-05T13:48:22.072Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1668,8 +1588,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-ani.jefriardi-88.workers.dev/now",
-      "host": "world-clock-ani.jefriardi-88.workers.dev",
+      "url": "https://world-clock-buk.jefriardi-88.workers.dev/now",
+      "host": "world-clock-buk.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1677,10 +1597,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0xe1cc69ce89dd082c298adfd64c5c80965865ff74",
+      "payTo": "0x2a62f4de7e3f99a634c6c34cb817c458aa5956c7",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:53.146Z",
+      "lastIndexed": "2026-12-05T13:44:39.217Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1688,8 +1608,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-baju.jefriardi-88.workers.dev/now",
-      "host": "world-clock-baju.jefriardi-88.workers.dev",
+      "url": "https://world-clock-bvertyu.jefriardi-88.workers.dev/now",
+      "host": "world-clock-bvertyu.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1697,10 +1617,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0xe95669a03e62eb36f2609b65bba17938905d55f9",
+      "payTo": "0xc374705b7e391640059255f16f7f093ed7dd3369",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:49.553Z",
+      "lastIndexed": "2026-12-05T13:48:22.022Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1708,8 +1628,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-hendrik.jefriardi-88.workers.dev/now",
-      "host": "world-clock-hendrik.jefriardi-88.workers.dev",
+      "url": "https://world-clock-credy.jefriardi-88.workers.dev/now",
+      "host": "world-clock-credy.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1717,10 +1637,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x89b3e00e554806a2951166db42a74339120bea91",
+      "payTo": "0x099dc979a29e168ba3d25fb9e293a4e8aa34fd7e",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:35:55.724Z",
+      "lastIndexed": "2026-12-05T13:44:44.099Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1728,8 +1648,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-jihan1.jefriardi-88.workers.dev/now",
-      "host": "world-clock-jihan1.jefriardi-88.workers.dev",
+      "url": "https://world-clock-cris.jefriardi-88.workers.dev/now",
+      "host": "world-clock-cris.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1737,10 +1657,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x1d5d3bd25bedf0ee1ca60fb61d5a88c2cbf93cf0",
+      "payTo": "0x5f002b8e0aa3716185835a0ae32f097040e2cc8a",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:27:51.719Z",
+      "lastIndexed": "2026-12-05T14:12:56.066Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1748,8 +1668,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-ndemo.jefriardi-88.workers.dev/now",
-      "host": "world-clock-ndemo.jefriardi-88.workers.dev",
+      "url": "https://world-clock-cungkring.jefriardi-88.workers.dev/now",
+      "host": "world-clock-cungkring.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1757,10 +1677,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x4d35929bc1899242481559f1a49163c1934dc52e",
+      "payTo": "0x6ae29eaa6c420d12d4dc7ea930ba70cb6c2c6f72",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:30:58.980Z",
+      "lastIndexed": "2026-12-05T14:13:25.003Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1768,8 +1688,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-redit.jefriardi-88.workers.dev/now",
-      "host": "world-clock-redit.jefriardi-88.workers.dev",
+      "url": "https://world-clock-deser.jefriardi-88.workers.dev/now",
+      "host": "world-clock-deser.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1777,10 +1697,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x7564f185bce94564c87548cb6b45d6658633d820",
+      "payTo": "0x7a5780ef4f8aec688b10462f430888ef50b0aa94",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:43:17.345Z",
+      "lastIndexed": "2026-12-05T14:50:28.611Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1788,8 +1708,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-reny.cf2-300.workers.dev/now",
-      "host": "world-clock-reny.cf2-300.workers.dev",
+      "url": "https://world-clock-j3k0.jefriardi-88.workers.dev/now",
+      "host": "world-clock-j3k0.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1797,10 +1717,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x48c4c19c0c9f6f97f92bc9915e6bf4399029764b",
+      "payTo": "0x0915f7fb647b1d9576c24a3cabfbae34644951d8",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:36:52.067Z",
+      "lastIndexed": "2026-12-05T13:57:20.999Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1808,8 +1728,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-rian3.jefriardi-88.workers.dev/now",
-      "host": "world-clock-rian3.jefriardi-88.workers.dev",
+      "url": "https://world-clock-j404.jefriardi-88.workers.dev/now",
+      "host": "world-clock-j404.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1817,10 +1737,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0xdd646714d27bc613e4f65f15ad6c0d09f162a194",
+      "payTo": "0x9bb13c2277cb45992559cb3437a737682eafb494",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:27:47.727Z",
+      "lastIndexed": "2026-12-05T14:13:00.339Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1828,8 +1748,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-ribot.jefriardi-88.workers.dev/now",
-      "host": "world-clock-ribot.jefriardi-88.workers.dev",
+      "url": "https://world-clock-jlahir.jefriardi-88.workers.dev/now",
+      "host": "world-clock-jlahir.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1837,10 +1757,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x3a99ca1331acc7969f930efe4c653aec91c3b7b5",
+      "payTo": "0xd892ee7a734ad3de9b7fccd209beb332a1966198",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:27:49.461Z",
+      "lastIndexed": "2026-12-05T13:44:25.598Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1848,8 +1768,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-runisa.jefriardi-88.workers.dev/now",
-      "host": "world-clock-runisa.jefriardi-88.workers.dev",
+      "url": "https://world-clock-mawar.jefriardi-88.workers.dev/now",
+      "host": "world-clock-mawar.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1857,10 +1777,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x29460d9fe657ea0a96ff3ce5d4bbfde0e7f3295d",
+      "payTo": "0xeb384bb921bdbfc1175b4990f8e0b4691baece41",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T04:27:45.807Z",
+      "lastIndexed": "2026-12-05T14:49:22.582Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1868,8 +1788,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-wahed.jefriardi-88.workers.dev/now",
-      "host": "world-clock-wahed.jefriardi-88.workers.dev",
+      "url": "https://world-clock-miliko.jefriardi-88.workers.dev/now",
+      "host": "world-clock-miliko.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1877,10 +1797,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0xbb2678ac196a8a9ce0eb82a0a237e181a76c3774",
+      "payTo": "0x7aab77b8a0ad93371b7cd8710827d13b9b529da5",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:18:52.350Z",
+      "lastIndexed": "2026-12-05T14:13:10.266Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1888,8 +1808,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-ytub.jefriardi-88.workers.dev/now",
-      "host": "world-clock-ytub.jefriardi-88.workers.dev",
+      "url": "https://world-clock-nemjek.jefriardi-88.workers.dev/now",
+      "host": "world-clock-nemjek.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1897,10 +1817,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x1A47Dd570a36d3f1180A1A6A67B31C5c9738D9BD",
+      "payTo": "0x3f6460860d18fbc26433900cafbb26b5adfc88a8",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:18:55.339Z",
+      "lastIndexed": "2026-12-05T14:49:40.591Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1908,8 +1828,8 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://world-clock-yudi.jefriardi-88.workers.dev/now",
-      "host": "world-clock-yudi.jefriardi-88.workers.dev",
+      "url": "https://world-clock-opoan.jefriardi-88.workers.dev/now",
+      "host": "world-clock-opoan.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
@@ -1917,10 +1837,10 @@
         "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x02ebbd76c70441AB03dAfC1Ce3F975A98a6ec483",
+      "payTo": "0xc3ae1b717e3718b364cfa62d28550e79dca48902",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T03:18:56.229Z",
+      "lastIndexed": "2026-12-05T14:38:00.654Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1928,19 +1848,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/deep_research",
-      "host": "x402.freeq.one",
+      "url": "https://world-clock-opret.jefriardi-88.workers.dev/now",
+      "host": "world-clock-opret.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "64000",
-        "usd": 0.064,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0xfb3c4bb22e7d81ebd1e1873aba448e62a9f4f14c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:24.701Z",
+      "lastIndexed": "2026-12-05T13:43:05.024Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1948,19 +1868,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/drug_price_nadac",
-      "host": "x402.freeq.one",
+      "url": "https://world-clock-pakmi.jefriardi-88.workers.dev/now",
+      "host": "world-clock-pakmi.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "5000",
-        "usd": 0.005,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0xdd49396992af1caa4b64e2fdcaacc670c5df0fdf",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:18.087Z",
+      "lastIndexed": "2026-12-05T13:57:20.556Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1968,19 +1888,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/email_deliverability_check",
-      "host": "x402.freeq.one",
+      "url": "https://world-clock-songopoli.jefriardi-88.workers.dev/now",
+      "host": "world-clock-songopoli.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "2000",
-        "usd": 0.002,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0x052c832c0c902569e95f461126102ec097d04d05",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:26.018Z",
+      "lastIndexed": "2026-12-05T14:38:16.371Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -1988,19 +1908,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/giftcard/api/buy",
-      "host": "x402.freeq.one",
+      "url": "https://world-clock-suya.jefriardi-88.workers.dev/now",
+      "host": "world-clock-suya.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "50000",
-        "usd": 0.05,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0x613db2104a923cd6315bfb948f041abf874694ec",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:28.654Z",
+      "lastIndexed": "2026-12-05T14:49:21.034Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -2008,19 +1928,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/hts_tariff_lookup",
-      "host": "x402.freeq.one",
+      "url": "https://world-clock-tera.jefriardi-88.workers.dev/now",
+      "host": "world-clock-tera.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "8000",
-        "usd": 0.008,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0xacfe683bf485fbf8f23222482021ae3e314caa72",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:22.037Z",
+      "lastIndexed": "2026-12-05T14:38:18.242Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -2028,19 +1948,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/smtp_send",
-      "host": "x402.freeq.one",
+      "url": "https://world-clock-veroh.jefriardi-88.workers.dev/now",
+      "host": "world-clock-veroh.jefriardi-88.workers.dev",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "2000",
-        "usd": 0.002,
+        "raw": "1000",
+        "usd": 0.001,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0x7eadde9f3692c5577d6c60d23e6089758c14f5ba",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:27.336Z",
+      "lastIndexed": "2026-12-05T14:38:12.506Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -2048,19 +1968,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/uk_food_hygiene",
-      "host": "x402.freeq.one",
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/checksum",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "5000",
-        "usd": 0.005,
+        "raw": "0",
+        "usd": 0,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:20.720Z",
+      "lastIndexed": "2026-12-05T14:52:31.942Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -2068,19 +1988,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/uk_planning_constraints",
-      "host": "x402.freeq.one",
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/csv-json",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "10000",
-        "usd": 0.01,
+        "raw": "0",
+        "usd": 0,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:19.407Z",
+      "lastIndexed": "2026-12-05T14:52:24.030Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -2088,19 +2008,19 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/us_census_geographies",
-      "host": "x402.freeq.one",
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/encode-decode",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "4000",
-        "usd": 0.004,
+        "raw": "0",
+        "usd": 0,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:23.392Z",
+      "lastIndexed": "2026-12-05T14:52:26.752Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
@@ -2108,19 +2028,99 @@
       "probedWith": "GET"
     },
     {
-      "url": "https://x402.freeq.one/tools/webhook_catch",
-      "host": "x402.freeq.one",
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/html-markdown",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
       "type": "http",
       "network": "eip155:8453",
       "price": {
-        "raw": "50000",
-        "usd": 0.05,
+        "raw": "0",
+        "usd": 0,
         "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
-      "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
       "x402Version": 2,
       "facilitator": "facilitator.payai.network",
-      "lastIndexed": "2026-12-05T02:59:29.967Z",
+      "lastIndexed": "2026-12-05T14:52:39.859Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/number-to-words",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "0",
+        "usd": 0,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:52:37.223Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/semver",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "0",
+        "usd": 0,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:52:29.319Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/unit-convert",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "0",
+        "usd": 0,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:52:34.659Z",
+      "source": "https://facilitator.payai.network/discovery/resources",
+      "alive": true,
+      "httpStatus": 402,
+      "challengePresent": true,
+      "probedWith": "GET"
+    },
+    {
+      "url": "https://xucen-38-190-138-230.run.pinggy-free.link/api/uuid",
+      "host": "xucen-38-190-138-230.run.pinggy-free.link",
+      "type": "http",
+      "network": "eip155:8453",
+      "price": {
+        "raw": "0",
+        "usd": 0,
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      },
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
+      "x402Version": 2,
+      "facilitator": "facilitator.payai.network",
+      "lastIndexed": "2026-12-05T14:52:21.373Z",
       "source": "https://facilitator.payai.network/discovery/resources",
       "alive": true,
       "httpStatus": 402,
